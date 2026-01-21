@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="css/offers.css">
+        <script src="https://kit.fontawesome.com/9e9696f065.js"
+            crossorigin="anonymous"></script>
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    </head>
+    <body>
+        <header>
+            <h1>A_ALazab</h1>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="login.html">LOGIN</a></li>
+                <li><a href="contact-us.html">CONTACT US</a></li>
+                <li><a href="contact-us.html">REGISTER</a></li>
+            </ul>
+        </header>
+        <nav>
+            <h1>Our Offers</h1>
+            <h2>Your device ..is waiting for you at a lower price.</h2>
+        </nav>
+        <main>
+            <div class="card card1">
+                <img src="image/i1.jpg">
+                <div class="name">DELL</div>
+                <div class="desc">
+                    <span>windows:10</span>
+                    <span>RAM:32G</span>
+                    <span>befor:<del>$1000</del></span>
+                    <span>now:<span class="new">600</span></span>
+                </div>
+            </div>
+            <div class="card card2">
+                <img src="image/i2.jpg">
+                <div class="name">HP</div>
+                <div class="desc">
+                    <span>windows:10</span>
+                    <span>RAM:64G</span>
+                    <span>befor:<del>$2000</del></span>
+                    <span>now:<span class="new">1200</span></span>
+                </div>
+            </div>
+            <div class="card card3">
+                <img src="image/i3.jpg">
+                <div class="name">HP</div>
+                <div class="desc">
+                    <span>windows:10</span>
+                    <span>RAM:32G</span>
+                    <span>befor:<del>$1200</del></span>
+                    <span>now:<span class="new">800</span></span>
+                </div>
+            </div>
+            <div class="card card4">
+                <img src="image/i4.jpg">
+                <div class="name">DELL</div>
+                <div class="desc">
+                    <span>windows:10</span>
+                    <span>RAM:64G</span>
+                    <span>befor:<del>$2000</del></span>
+                    <span>now:<span class="new">1200</span></span>
+                </div>
+            </div>
+            <div class="card card5">
+                <img src="image/i5.jpg">
+                <div class="name">LENOVO</div>
+                <div class="desc">
+                    <span>windows:10</span>
+                    <span>RAM:32G</span>
+                    <span>befor:<del>$1200</del></span>
+                    <span>now:<span class="new">800</span></span>
+                </div>
+            </div>
+            <div class="card card6">
+                <img src="image/i6.jpg">
+                <div class="name">ACER</div>
+                <div class="desc">
+                    <span>windows:10</span>
+                    <span>RAM:32G</span>
+                    <span>befor:<del>$1000</del></span>
+                    <span>now:<span class="new">600</span></span>
+                </div>
+
+            </div>
+            <div class="card card7">
+                <img src="image/i7.jpg">
+                <div class="name">HP</div>
+                <div class="desc">
+                    <span>windows:10</span>
+                    <span>RAM:16G</span>
+                    <span>befor:<del>$800</del></span>
+                    <span>now:<span class="new">500</span></span>
+                </div>
+            </div>
+        </main>
+        <aside>
+            <p>Other devices</p>
+            <div class="wow"></div>
+        </aside>
+        <footer>
+            <i class="fa-brands fa-whatsapp"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-github"></i>
+            <i class="fa-brands fa-facebook-f"></i>
+        </footer>
+    </body>
+</html>

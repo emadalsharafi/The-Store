@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body
+{
+    
+    height: 100vh;
+    background: url(/image/i4.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    font-family: sans-serif;
+    position: relative;
+}
+.loginBox
+{
+    position: absolute;
+    top: 60%;
+    left : 51%;
+    transform: translate(-50%, -66%);
+    border: 2px solid #fff;
+    border-radius: 20px;
+    width: 350;
+    height: ;
+    padding: 80px 40px;
+    box-sizing: border-box;
+    background: rgba(150, 164, 185, 0.348);
+}
+h2
+{
+    margin: 0;
+    padding: 0 0 30px;
+    color: #0e0e0e;
+    text-align: center;
+}
+.loginBox input[type="text"],
+.loginBox input[type="Password"] {
+    border: none;
+    border-bottom: 2px solid #1c1a1a;
+    background: transparent;
+    outline: none;
+    height: 30px;
+    color: #dfdfe4;
+    font-size: 20px;
+}
+::placeholder{
+    color:#ffffff57;
+}
+.loginBox button {
+    border: none;
+    height: 40px;
+    margin-top: 30px;
+    width: 100%;
+    margin-bottom: 30px;
+    color: #555f77;
+    font-size: 16px;
+    background: #28263371;
+    cursor: pointer;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+.loginBox button:hover{
+    background: #666374;
+}
+.loginBox button {
+    color: #fff;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+a {
+    color: rgb(6,6,6);
+    text-decoration: none;
+}
